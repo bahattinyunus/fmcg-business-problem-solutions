@@ -1,6 +1,10 @@
 ﻿![FMCG for Software Engineers Banner](assets/banner.png)
 
 # FMCG for Software Engineers
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **"Kod bilen çok, FMCG’yi anlayan az."**
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
